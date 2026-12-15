@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>burner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <span class="mark">burner</span>
+  <nav>
+    <a href="#" data-tab="music" class="on">music cd</a>
+    <a href="#" data-tab="picture">disc picture</a>
+  </nav>
+  <span class="drive"><span id="drive">drive: not checked</span> <a href="#" id="drive-check">check</a></span>
+</header>
+
+<main>
+  <section id="music" class="tab on"></section>
+  <section id="picture" class="tab"></section>
+</main>
+
+<div id="log" hidden>
+  <div class="log-head"><span id="log-title">burning</span> <a href="#" id="log-close">close</a></div>
+  <pre id="log-body"></pre>
+</div>
+
+<dialog id="ask">
+  <div id="ask-body"></div>
+  <div class="row end"><button id="ask-no">cancel</button> <button id="ask-yes" class="hot">go</button></div>
+</dialog>
+
+<script src="vendor/fabric.min.js"></script>
+<script src="main.js"></script>
+<script src="music.js"></script>
+<script src="picture.js"></script>
+</body>
+</html>
